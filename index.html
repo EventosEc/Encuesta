@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Satisfacción - Empresa Courier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <aside class="sidebar left-sidebar">
+            <div class="ad-content">
+                <h3>Cobertura Zona Norte</h3>
+                <p>Cubrimos la zona norte del país con entregas inmediatas en 24 horas como: Tulcán, San Gabriel, Mira, Huaca, La Paz, Bolívar, El Ángel, Cunque(r), Julio Andrade, Ibarra, Otavalo, Ambuquí, Cotacachi, Atuntaqui, Natabuela, Mascarilla, San Antonio, Cajas, Quito, Cayambe, Cusubamba, Tabacundo y Guayllabamba.</p>
+            </div>
+        </aside>
+
+        <div class="container">
+        <div class="logo-container">
+            <!-- Reemplaza 'logo.png' con la ruta real de tu imagen -->
+            <img src="ec.png" alt="Logo Empresa Courier" class="logo">
+        </div>
+
+    <h1>Encuesta de Satisfacción del Cliente</h1>
+
+    <div class="intro-text">
+        <p>
+            Estimado cliente, su opinión es muy importante para nosotros. Esta encuesta tiene como objetivo
+            <strong>mejorar nuestros procesos y procedimientos internos</strong>, con el único fin de elevar su nivel de satisfacción.
+        </p>
+
+        <div class="benefit-box">
+            <p><strong>🎁 Beneficio:</strong> Al completar esta encuesta, recibirá un descuento en su próximo envío.</p>
+            <p><strong>Nota importante:</strong> Obtendrá su descuento <strong>independientemente de que su opinión sea positiva o negativa</strong>. Valoramos su honestidad para ayudarnos a mejorar.</p>
+        </div>
+    </div>
+
+    <form id="encuestaForm">
+
+        <h2>1. Información General</h2>
+
+        <label>Nombre (opcional):</label>
+        <input type="text" name="nombre">
+
+        <label>Frecuencia de uso del servicio:</label>
+        <select name="frecuencia">
+            <option>Primera vez</option>
+            <option>Ocasional</option>
+            <option>Frecuente</option>
+        </select>
+
+        <h2>2. Experiencia General</h2>
+
+        <label>¿Cómo califica su experiencia general?</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="experiencia" value="Excelente"> Excelente</label>
+            <label class="radio-label"><input type="radio" name="experiencia" value="Buena"> Buena</label>
+            <label class="radio-label"><input type="radio" name="experiencia" value="Regular"> Regular</label>
+            <label class="radio-label"><input type="radio" name="experiencia" value="Mala"> Mala</label>
+        </div>
+
+        <label>¿El servicio cumplió sus expectativas?</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="expectativas" value="Si"> Sí</label>
+            <label class="radio-label"><input type="radio" name="expectativas" value="No"> No</label>
+        </div>
+        <textarea name="detalle_expectativas" rows="2" placeholder="Cuéntenos por qué (opcional)"></textarea>
+
+        <h2>3. Servicio al Cliente</h2>
+
+        <label>Califique la atención del personal:</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="personal" value="Excelente"> Excelente</label>
+            <label class="radio-label"><input type="radio" name="personal" value="Buena"> Buena</label>
+            <label class="radio-label"><input type="radio" name="personal" value="Regular"> Regular</label>
+            <label class="radio-label"><input type="radio" name="personal" value="Mala"> Mala</label>
+        </div>
+
+        <label>¿El personal fue amable y respetuoso?</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="amabilidad" value="Si"> Sí</label>
+            <label class="radio-label"><input type="radio" name="amabilidad" value="No"> No</label>
+        </div>
+        <textarea name="detalle_amabilidad" rows="2" placeholder="Más detalles sobre el trato (opcional)"></textarea>
+
+        <label>Comentarios sobre el personal:</label>
+        <textarea name="comentarios_personal" rows="4" cols="50"></textarea>
+
+        <h2>4. Procesos y Servicio</h2>
+
+        <label>¿El tiempo de entrega fue adecuado?</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="tiempo" value="Si"> Sí</label>
+            <label class="radio-label"><input type="radio" name="tiempo" value="No"> No</label>
+        </div>
+        <textarea name="detalle_tiempo" rows="2" placeholder="Comentarios sobre el tiempo de entrega (opcional)"></textarea>
+
+        <label>¿El proceso de envío fue fácil?</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="proceso" value="Si"> Sí</label>
+            <label class="radio-label"><input type="radio" name="proceso" value="No"> No</label>
+        </div>
+        <textarea name="detalle_proceso" rows="2" placeholder="¿Hubo alguna dificultad? (opcional)"></textarea>
+
+        <label>¿Recibió información clara sobre su envío?</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="informacion" value="Si"> Sí</label>
+            <label class="radio-label"><input type="radio" name="informacion" value="No"> No</label>
+        </div>
+        <textarea name="detalle_informacion" rows="2" placeholder="¿Qué información faltó o no fue clara? (opcional)"></textarea>
+
+        <h2>5. Mejoras e Innovación</h2>
+
+        <label>¿Qué le gustaría que mejoremos?</label>
+        <textarea name="mejoras" rows="4" cols="50"></textarea>
+
+        <label>¿Qué servicios le gustaría que implementemos?</label>
+        <textarea name="implementaciones" rows="4" cols="50"></textarea>
+
+        <label>¿Qué tan probable es que recomiende nuestra empresa?</label>
+        <div class="radio-group">
+            <label class="radio-label"><input type="radio" name="recomendacion" value="Muy probable"> Muy probable</label>
+            <label class="radio-label"><input type="radio" name="recomendacion" value="Probable"> Probable</label>
+            <label class="radio-label"><input type="radio" name="recomendacion" value="Poco probable"> Poco probable</label>
+            <label class="radio-label"><input type="radio" name="recomendacion" value="Nada probable"> Nada probable</label>
+        </div>
+        <textarea name="detalle_recomendacion" rows="2" placeholder="¿Hay alguna razón en específico? (opcional)"></textarea>
+
+        <h2>6. Opinión General</h2>
+
+        <label>¿Cuál es su percepción de nuestra empresa?</label>
+        <textarea name="percepcion" rows="4" cols="50"></textarea>
+
+        <label>Recomendaciones adicionales:</label>
+        <textarea name="recomendaciones" rows="4" cols="50"></textarea>
+
+        <label>Comentarios adicionales:</label>
+        <textarea name="comentarios" rows="4" cols="50"></textarea>
+
+        <h2>Confirmación</h2>
+
+        <label class="checkbox-label">
+            <input type="checkbox" required> Confirmo que la información proporcionada es verídica.
+        </label>
+
+        <button type="submit">Enviar Encuesta</button>
+
+    </form>
+
+    <p>
+        Gracias por su tiempo. Su opinión nos ayuda a mejorar y brindarle un mejor servicio.
+    </p>
+    </div>
+
+        <aside class="sidebar right-sidebar">
+            <div class="ad-content">
+                <h3>Nuestros Servicios</h3>
+                <p>Ofrecemos un servicio de transporte confiable y eficiente, adaptado a tus necesidades.</p>
+                <p>Realizamos entregas de distintos tipos de carga, como:</p>
+                <p style="text-align: left; padding-left: 10px;">
+                    • Sobres y documentos importantes<br>
+                    • Paquetes pequeños y medianos<br>
+                    • Bultos y mercadería general<br>
+                    • Encomiendas de gran volumen<br>
+                    • Carga frágil y delicada<br>
+                    • Equipos y productos especiales
+                </p>
+                <p>Nos comprometemos a que tus envíos lleguen seguros y a tiempo.</p>
+            </div>
+        </aside>
+    </div>
+
+    <div class="footer-images">
+        <img src="sr.png" alt="Información adicional izquierda" class="bottom-img">
+        <img src="caja.png" alt="Información adicional derecha" class="bottom-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
