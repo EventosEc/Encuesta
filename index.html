@@ -11,7 +11,12 @@
         <aside class="sidebar left-sidebar">
             <div class="ad-content">
                 <h3>Cobertura Zona Norte</h3>
-                <p>Cubrimos la zona norte del país con entregas inmediatas en 24 horas como: Tulcán, San Gabriel, Mira, Huaca, La Paz, Bolívar, El Ángel, Cunque(r), Julio Andrade, Ibarra, Otavalo, Ambuquí, Cotacachi, Atuntaqui, Natabuela, Mascarilla, San Antonio, Cajas, Quito, Cayambe, Cusubamba, Tabacundo y Guayllabamba.</p>
+                <p><strong>Carchi:</strong> Bolívar, Cunquer, El Ángel, Huaca, Julio Andrade, La Paz, Mira, San Gabriel, Tulcán.</p>
+                <p><strong>Imbabura:</strong> Ambuquí, Atuntaqui, Cotacachi, Ibarra, Mascarilla, Natabuela, Otavalo, San Antonio.</p>
+                <p><strong>Pichincha:</strong> Cajas, Cayambe, Cusubamba, Guayllabamba, Quito, Tabacundo.</p>
+                <p style="font-size: 0.85em; margin-top: 10px; border-top: 1px solid var(--secondary-blue); padding-top: 8px; text-align: center;">
+                    🚚 <strong>Entregas inmediatas en 24 horas</strong>
+                </p>
             </div>
         </aside>
 
@@ -26,12 +31,12 @@
     <div class="intro-text">
         <p>
             Estimado cliente, su opinión es muy importante para nosotros. Esta encuesta tiene como objetivo
-            <strong>mejorar nuestros procesos y procedimientos internos</strong>, con el único fin de elevar su nivel de satisfacción.
+            <strong>fortalecer nuestros procesos y procedimientos internos</strong>, con el único fin de elevar su nivel de satisfacción.
         </p>
 
         <div class="benefit-box">
-            <p><strong>🎁 Beneficio:</strong> Al completar esta encuesta, recibirá un descuento en su próximo envío.</p>
-            <p><strong>Nota importante:</strong> Obtendrá su descuento <strong>independientemente de que su opinión sea positiva o negativa</strong>. Valoramos su honestidad para ayudarnos a mejorar.</p>
+            <p><strong>🎁 Beneficio:</strong> Al completar esta encuesta, recibirá un <strong>20% de descuento</strong> sobre el valor de su próxima encomienda.</p>
+            <p><strong>Nota importante:</strong> Obtendrá su descuento <strong>independientemente de que su opinión sea positiva o negativa</strong>. Valoramos su honestidad para ayudarnos a fortalecer nuestros servicios.</p>
         </div>
     </div>
 
@@ -48,6 +53,67 @@
             <option>Ocasional</option>
             <option>Frecuente</option>
         </select>
+
+        <label>¿Desde qué ciudad responde esta encuesta?</label>
+        <input list="ciudades-ecuador" name="ciudad" placeholder="Escriba para buscar su ciudad..." required>
+        <datalist id="ciudades-ecuador">
+            <!-- Ciudades principales y de cobertura especial -->
+            <option value="Quito">
+            <option value="Guayaquil">
+            <option value="Cuenca">
+            <option value="Santo Domingo">
+            <option value="Machala">
+            <option value="Durán">
+            <option value="Portoviejo">
+            <option value="Loja">
+            <option value="Ambato">
+            <option value="Esmeraldas">
+            <option value="Quevedo">
+            <option value="Riobamba">
+            <option value="Milagro">
+            <option value="Ibarra">
+            <option value="La Libertad">
+            <option value="Babahoyo">
+            <option value="Sangolquí">
+            <option value="Daule">
+            <option value="Latacunga">
+            <option value="Tulcán">
+            <option value="Chone">
+            <option value="Pasaje">
+            <option value="Santa Rosa">
+            <option value="Nueva Loja">
+            <option value="Huaquillas">
+            <option value="Santa Elena">
+            <option value="Cayambe">
+            <option value="Otavalo">
+            <option value="Manta">
+            <option value="Salinas">
+            <option value="Azogues">
+            <option value="Puyo">
+            <option value="Tena">
+            <option value="Macas">
+            <option value="Zamora">
+            <option value="Guaranda">
+            <!-- Localidades adicionales de cobertura Zona Norte -->
+            <option value="San Gabriel">
+            <option value="Mira">
+            <option value="Huaca">
+            <option value="La Paz">
+            <option value="Bolívar">
+            <option value="El Ángel">
+            <option value="Cunquer">
+            <option value="Julio Andrade">
+            <option value="Ambuquí">
+            <option value="Cotacachi">
+            <option value="Atuntaqui">
+            <option value="Natabuela">
+            <option value="Mascarilla">
+            <option value="San Antonio">
+            <option value="Cajas">
+            <option value="Cusubamba">
+            <option value="Tabacundo">
+            <option value="Guayllabamba">
+        </datalist>
 
         <h2>2. Experiencia General</h2>
 
@@ -140,16 +206,12 @@
         <h2>Confirmación</h2>
 
         <label class="checkbox-label">
-            <input type="checkbox" required> Confirmo que la información proporcionada es verídica.
+            <input type="checkbox" name="confirmacion" required> Confirmo que la información proporcionada es verídica.
         </label>
 
         <button type="submit">Enviar Encuesta</button>
 
     </form>
-
-    <p>
-        Gracias por su tiempo. Su opinión nos ayuda a mejorar y brindarle un mejor servicio.
-    </p>
     </div>
 
         <aside class="sidebar right-sidebar">
@@ -166,6 +228,11 @@
                     • Equipos y productos especiales
                 </p>
                 <p>Nos comprometemos a que tus envíos lleguen seguros y a tiempo.</p>
+            </div>
+            <div class="ad-content" style="margin-top: 25px; border-top: 2px dashed var(--secondary-blue); padding-top: 15px;">
+                <h3>Cobertura Nacional</h3>
+                <p style="text-align: center;"><strong>🚀 ¡Servicio Puerta a Puerta!</strong></p>
+                <p>Llegamos a cada rincón del Ecuador. Recogemos y entregamos sus encomiendas directamente en su <strong>domicilio u oficina</strong> para su mayor comodidad.</p>
             </div>
         </aside>
     </div>

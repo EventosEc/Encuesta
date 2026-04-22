@@ -48,10 +48,11 @@ function enviarEncuesta(codigo) {
     form.innerHTML = `
         <div class="success-message">
             <p>¡Muchas gracias! Tu encuesta ha sido enviada con éxito.</p>
-            <p>Tu código de descuento exclusivo es:</p>
+            <p>Tu código de descuento exclusivo del 20% es:</p>
             <div class="discount-code">${codigo}</div>
             <p>Toma una captura de pantalla o guarda este código y preséntalo en tu próximo envío.</p>
-            <div class="disclaimer-box">* Los descuentos serán válidos con encomiendas a pesos mayores a 20kg de oficina a oficina.</div>
+            <div class="disclaimer-box">* El descuento del 20% será válido con encomiendas a pesos mayores a 20kg de oficina a oficina.</div>
+            <p style="margin-top: 20px; font-weight: normal;">Gracias por su tiempo. Su opinión nos ayuda a mejorar y brindarle un mejor servicio.</p>
         </div>
     `;
 }
